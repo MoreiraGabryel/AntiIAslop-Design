@@ -1,0 +1,31 @@
+{
+  "stage": "hero",
+  "reference": "skill/references/hero.md",
+  "viewports": [1440, 768, 390],
+  "cases": [
+    {
+      "id": "hero-01-saas-financas",
+      "input": "benchmark/inputs/hero-01-saas-financas.md",
+      "output": "benchmark/components/hero/outputs/v1/hero-01-saas-financas/index.html",
+      "status": "pending"
+    },
+    {
+      "id": "hero-02-cli-devtool",
+      "input": "benchmark/inputs/hero-02-cli-devtool.md",
+      "output": "benchmark/components/hero/outputs/v1/hero-02-cli-devtool/index.html",
+      "status": "pending"
+    },
+    {
+      "id": "hero-03-agenda-clinica",
+      "input": "benchmark/inputs/hero-03-agenda-clinica.md",
+      "output": "benchmark/components/hero/outputs/v1/hero-03-agenda-clinica/index.html",
+      "status": "pending"
+    },
+    {
+      "id": "hero-04-estudio-design",
+      "input": "benchmark/inputs/hero-04-estudio-design.md",
+      "output": "benchmark/components/hero/outputs/v1/hero-04-estudio-design/index.html",
+      "status": "pending"
+    }
+  ]
+}

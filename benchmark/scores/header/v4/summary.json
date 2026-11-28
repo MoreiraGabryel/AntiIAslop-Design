@@ -1,0 +1,31 @@
+{
+  "stage": "header",
+  "version": "v4",
+  "generatedAt": "2026-11-18T16:53:51.713Z",
+  "cases": [
+    {
+      "id": "header-08-estados-tema",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "header-09-estados-tema-instrument",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 0,
+  "totalWeight": 0
+}

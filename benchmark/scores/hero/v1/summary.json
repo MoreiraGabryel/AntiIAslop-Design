@@ -1,0 +1,55 @@
+{
+  "stage": "hero",
+  "version": "v1",
+  "generatedAt": "2026-11-13T02:40:17.190Z",
+  "cases": [
+    {
+      "id": "hero-01-saas-financas",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "hero-02-cli-devtool",
+      "count": 1,
+      "score": 2,
+      "verdict": "intencional",
+      "flagged": [
+        "emoji-nos-titulos"
+      ],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "hero-03-agenda-clinica",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "hero-04-estudio-design",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 1,
+  "totalWeight": 2
+}

@@ -1,0 +1,42 @@
+{
+  "stage": "header",
+  "version": "v1",
+  "generatedAt": "2026-11-18T16:53:51.676Z",
+  "cases": [
+    {
+      "id": "header-01-editorial",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "header-02-minimal",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "header-03-produto",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 0,
+  "totalWeight": 0
+}

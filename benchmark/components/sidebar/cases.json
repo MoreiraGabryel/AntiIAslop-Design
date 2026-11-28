@@ -1,0 +1,17 @@
+{
+  "stage": "sidebar",
+  "reference": "skill/references/sidebar.md",
+  "viewports": [1440, 768, 390],
+  "states": [
+    {"id":"hover-aberta","width":1440,"hover":".sidebar","label":"expansão ao passar o mouse"},
+    {"id":"menu-aberto","width":390,"click":".js-menu","label":"navegação mobile aberta"},
+    {"id":"tema-escuro","width":1440,"click":".top-actions .js-theme","label":"tema escuro"},
+    {"id":"novo-lancamento","width":390,"click":".js-add","label":"adicionar lançamento"},
+    {"id":"perfil","width":1440,"click":".top-actions [data-page=profile]","label":"perfil editável"}
+  ],
+  "cases": [
+    {"id":"sidebar-01-minimal","input":"benchmark/inputs/sidebar-em-dia.md","output":"benchmark/components/sidebar/outputs/v1/sidebar-01-minimal/index.html","status":"candidate"},
+    {"id":"sidebar-02-modular","input":"benchmark/inputs/sidebar-em-dia.md","output":"benchmark/components/sidebar/outputs/v1/sidebar-02-modular/index.html","status":"candidate","states":[{"id":"area-pessoal","width":1440,"click":".rail [data-page=profile]","label":"módulo pessoal"}]},
+    {"id":"sidebar-03-perfil","input":"benchmark/inputs/sidebar-em-dia.md","output":"benchmark/components/sidebar/outputs/v1/sidebar-03-perfil/index.html","status":"candidate","states":[{"id":"recolhida","width":1440,"click":[".nav-link[data-page=overview]",".collapse"],"label":"sidebar recolhida"}]}
+  ]
+}

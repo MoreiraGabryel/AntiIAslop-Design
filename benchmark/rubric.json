@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "updated": "2026-11-12",
+  "source": "skill/references/auditoria-ai-slop.md",
+  "scale": [
+    {
+      "max": 2,
+      "label": "intencional",
+      "reading": "Interface intencional; revisar detalhe"
+    },
+    {
+      "max": 5,
+      "label": "slop-leve",
+      "reading": "Slop leve: parece template"
+    },
+    {
+      "max": 9,
+      "label": "slop-evidente",
+      "reading": "Slop evidente: produto não transmite confiança"
+    },
+    {
+      "max": 25,
+      "label": "slop-estrutural",
+      "reading": "Slop estrutural: refazer hierarquia e sistema visual"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cor",
+      "label": "Cor e acabamento",
+      "weight": 1.2
+    },
+    {
+      "id": "tipografia",
+      "label": "Tipografia e hierarquia",
+      "weight": 1.0
+    },
+    {
+      "id": "vaidade",
+      "label": "Componentes de vaidade",
+      "weight": 1.0
+    },
+    {
+      "id": "dados",
+      "label": "Dados e gráficos",
+      "weight": 1.3
+    },
+    {
+      "id": "layout",
+      "label": "Layout e interação",
+      "weight": 1.1
+    }
+  ],
+  "signals": [
+    {
+      "id": "gradiente-roxo-azul",
+      "label": "Gradiente roxo/azul no fundo ou no texto",
+      "category": "cor",
+      "severity": 3,
+      "mode": "static",
+      "detector": "regex",
+      "scope": "css",
+      "pattern": "linear-gradient\\s*\\([^;{}]*(#(?:7c3aed|8b5cf6|a855f7|c084fc|6d28d9|4f46e5|6366f1|818cf8|3b82f6|2563eb|60a5fa)|\\b(?:violet|indigo|purple|blue)\\b)",
+      "flags": "i",
+      "source": "video",
+      "fix": "Cor sólida com um único acento"
+    },
+    {
+      "id": "neon-sobre-preto",
+      "label": "Neon sobre preto",
+      "category": "cor",
+      "severity": 2,
+      "mode": "static",
+      "detector": "neon",
+      "scope": "css",
+      "source": "video",
+      "fix": "Dark real: superfícies em camadas e contraste por tipografia"
+    },
+    {
+      "id": "glassmorphism",
+      "label": "Efeito de vidro (glassmorphism) nos cards",
+      "category": "cor",
+      "severity": 2,
+      "mode": "static",
+      "detector": "regex",
+      "scope": "css",
+      "pattern": "(?:-webkit-)?backdrop-filter\\s*:[^;{}]*blur",
+      "flags": "i",
+      "source": "video",
+      "fix": "Fundo opaco, borda sutil, hierarquia por espaçamento"
+    },
+    {
+      "id": "sombra-desproporcional",
+      "label": "Sombra desproporcional",
+      "category": "cor",
+      "severity": 2,
+      "mode": "static",
+      "detector": "shadow",
+      "scope": "css",
+      "source": "video",
+      "fix": "No máximo uma sombra sutil; preferir borda e contraste"
+    },
+    {
+      "id": "faixa-colorida-borda",
+      "label": "Faixa colorida na borda do card",
+      "category": "cor",
+      "severity": 1,
+      "mode": "static",
+      "detector": "regex",
+      "scope": "css",
+      "pattern": "border-image\\s*:[^;{}]*gradient|border-(?:top|right|bottom|left)\\s*:[^;{}]*gradient",
+      "flags": "i",
+      "source": "video",
+      "fix": "Diferenciar por conteúdo, não por fita colorida"
+    },
+    {
+      "id": "eyebrow-em-tudo",
+      "label": "Eyebrow (kicker) em todo título",
+      "category": "tipografia",
+      "severity": 1,
+      "mode": "static",
+      "detector": "eyebrow",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Eyebrow só onde houver contexto real a acrescentar"
+    },
+    {
+      "id": "emoji-nos-titulos",
+      "label": "Emoji nos títulos ou como ícone",
+      "category": "tipografia",
+      "severity": 2,
+      "mode": "static",
+      "detector": "emoji",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Título em texto; ícone em SVG quando necessário"
+    },
+    {
+      "id": "icone-de-brilho",
+      "label": "Ícone de brilho (✨) como decoração",
+      "category": "tipografia",
+      "severity": 2,
+      "mode": "static",
+      "detector": "regex",
+      "scope": "markup",
+      "pattern": "✨|sparkle",
+      "flags": "i",
+      "source": "video",
+      "fix": "Remover; usar acento de cor ou peso tipográfico"
+    },
+    {
+      "id": "titulo-generico",
+      "label": "Título de gráfico como rótulo de planilha",
+      "category": "tipografia",
+      "severity": 1,
+      "mode": "static",
+      "detector": "heading-generic",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Título-pergunta ou título com a leitura do dado"
+    },
+    {
+      "id": "bem-vindo-de-volta",
+      "label": "\"Bem-vindo de volta\"",
+      "category": "tipografia",
+      "severity": 1,
+      "mode": "static",
+      "detector": "regex",
+      "scope": "text",
+      "pattern": "bem-vindo de volta|welcome back",
+      "flags": "i",
+      "source": "video",
+      "fix": "Nome, último acesso ou a tarefa pendente"
+    },
+    {
+      "id": "tag-ao-vivo",
+      "label": "Tag \"AO VIVO\"",
+      "category": "vaidade",
+      "severity": 1,
+      "mode": "static",
+      "detector": "regex",
+      "scope": "text",
+      "pattern": "\\bao vivo\\b|\\blive\\b",
+      "flags": "i",
+      "source": "video",
+      "fix": "Mostrar horário da última atualização"
+    },
+    {
+      "id": "chips-coloridos",
+      "label": "Chips coloridos como decoração",
+      "category": "vaidade",
+      "severity": 1,
+      "mode": "static",
+      "detector": "chips",
+      "scope": "css",
+      "source": "video",
+      "fix": "Chip só para status com semântica fixa"
+    },
+    {
+      "id": "icone-colorido-kpi",
+      "label": "Ícone colorido em cada KPI",
+      "category": "vaidade",
+      "severity": 1,
+      "mode": "static",
+      "detector": "kpi-icon",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Ícone neutro e consistente, ou nenhum"
+    },
+    {
+      "id": "badge-tendencia",
+      "label": "Badge verde com setinha de tendência",
+      "category": "vaidade",
+      "severity": 2,
+      "mode": "static",
+      "detector": "trend",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Mostrar delta com período e referência (+8% vs. mês anterior)"
+    },
+    {
+      "id": "rosca-com-total",
+      "label": "Rosca com o total no meio",
+      "category": "vaidade",
+      "severity": 2,
+      "mode": "static",
+      "detector": "donut",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Barra ou número direto quando o total é o dado principal"
+    },
+    {
+      "id": "sparkline-miniatura",
+      "label": "Sparkline minúscula sem eixo ou período",
+      "category": "vaidade",
+      "severity": 1,
+      "mode": "static",
+      "detector": "sparkline",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Linha com eixo, intervalo e ponto final rotulado"
+    },
+    {
+      "id": "arco-iris-graficos",
+      "label": "Arco-íris nos gráficos",
+      "category": "dados",
+      "severity": 3,
+      "mode": "static",
+      "detector": "rainbow",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Uma cor por significado, no máximo 2–3 séries"
+    },
+    {
+      "id": "grafico-sem-unidade",
+      "label": "Gráfico sem unidade, eixo ou fonte",
+      "category": "dados",
+      "severity": 3,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Unidade, período e origem do dado sempre visíveis",
+      "appliesTo": [
+        "dashboard"
+      ]
+    },
+    {
+      "id": "numeros-redondos",
+      "label": "Números plausíveis demais / redondos",
+      "category": "dados",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Dado realista com variação e casos de borda",
+      "appliesTo": [
+        "dashboard"
+      ]
+    },
+    {
+      "id": "insight-ninguem-le",
+      "label": "Insight em texto que ninguém lê",
+      "category": "dados",
+      "severity": 1,
+      "mode": "static",
+      "detector": "insight",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Uma frase curta com a decisão que o dado sugere"
+    },
+    {
+      "id": "menu-lateral-enfeite",
+      "label": "Menu lateral de enfeite",
+      "category": "layout",
+      "severity": 2,
+      "mode": "static",
+      "detector": "sidebar",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Sidebar só com destinos que existem"
+    },
+    {
+      "id": "filtro-que-nao-filtra",
+      "label": "Filtro que não filtra",
+      "category": "layout",
+      "severity": 3,
+      "mode": "static",
+      "detector": "filter",
+      "scope": "markup",
+      "source": "video",
+      "fix": "Todo controle altera o estado ou não existe"
+    },
+    {
+      "id": "card-dentro-de-card",
+      "label": "Card dentro de card com o mesmo peso",
+      "category": "layout",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Um nível de container; agrupar por seção"
+    },
+    {
+      "id": "densidade-baixa",
+      "label": "Muito espaço vazio com pouco dado",
+      "category": "layout",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Densidade adequada ao uso: mais dado, menos moldura"
+    },
+    {
+      "id": "scroll-horizontal-390",
+      "label": "Scroll horizontal em 390 px",
+      "category": "layout",
+      "severity": 3,
+      "mode": "browser",
+      "source": "derivado",
+      "fix": "Reflow real; tabela rola só dentro do próprio container"
+    }
+  ]
+}

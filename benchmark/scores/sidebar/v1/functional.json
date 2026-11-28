@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-11-28T19:29:44.229Z",
+  "results": [
+    {
+      "variant": "01-minimal",
+      "status": "passed",
+      "checks": [
+        "hover abre",
+        "saída sem seleção recolhe",
+        "seleção fixa aberta",
+        "controle recolhe",
+        "foco de teclado expande",
+        "cadastro",
+        "baixa",
+        "filtro",
+        "persistência",
+        "nome",
+        "upload e remoção de foto",
+        "tema",
+        "responsivo",
+        "drawer e Escape",
+        "sem erros JS"
+      ]
+    },
+    {
+      "variant": "02-modular",
+      "status": "passed",
+      "checks": [
+        "hover abre",
+        "saída sem seleção recolhe",
+        "seleção fixa aberta",
+        "controle recolhe",
+        "foco de teclado expande",
+        "cadastro",
+        "baixa",
+        "filtro",
+        "persistência",
+        "nome",
+        "upload e remoção de foto",
+        "tema",
+        "responsivo",
+        "drawer e Escape",
+        "sem erros JS"
+      ]
+    },
+    {
+      "variant": "03-perfil",
+      "status": "passed",
+      "checks": [
+        "hover abre",
+        "saída sem seleção recolhe",
+        "seleção fixa aberta",
+        "controle recolhe",
+        "foco de teclado expande",
+        "cadastro",
+        "baixa",
+        "filtro",
+        "persistência",
+        "nome",
+        "upload e remoção de foto",
+        "tema",
+        "responsivo",
+        "drawer e Escape",
+        "sem erros JS"
+      ]
+    }
+  ]
+}

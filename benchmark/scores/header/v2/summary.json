@@ -1,0 +1,31 @@
+{
+  "stage": "header",
+  "version": "v2",
+  "generatedAt": "2026-11-18T16:53:51.701Z",
+  "cases": [
+    {
+      "id": "header-04-centrado",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "header-05-centrado-instrument",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 0,
+  "totalWeight": 0
+}

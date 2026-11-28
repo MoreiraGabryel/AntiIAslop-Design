@@ -1,0 +1,149 @@
+{
+  "stage": "header",
+  "reference": "skill/references/header.md",
+  "viewports": [
+    1440,
+    768,
+    390
+  ],
+  "states": [
+    {
+      "id": "menu-aberto",
+      "width": 390,
+      "click": ".js-menu",
+      "label": "menu aberto"
+    }
+  ],
+  "cases": [
+    {
+      "id": "header-01-editorial",
+      "input": "benchmark/inputs/header-01-editorial.md",
+      "output": "benchmark/components/header/outputs/v1/header-01-editorial/index.html",
+      "status": "pending"
+    },
+    {
+      "id": "header-02-minimal",
+      "input": "benchmark/inputs/header-02-minimal.md",
+      "output": "benchmark/components/header/outputs/v1/header-02-minimal/index.html",
+      "status": "pending"
+    },
+    {
+      "id": "header-03-produto",
+      "input": "benchmark/inputs/header-03-produto.md",
+      "output": "benchmark/components/header/outputs/v1/header-03-produto/index.html",
+      "status": "pending"
+    },
+    {
+      "id": "header-04-centrado",
+      "input": "benchmark/inputs/header-04-centrado.md",
+      "output": "benchmark/components/header/outputs/v2/header-04-centrado/index.html",
+      "status": "candidate"
+    },
+    {
+      "id": "header-05-centrado-instrument",
+      "input": "benchmark/inputs/header-04-centrado.md",
+      "output": "benchmark/components/header/outputs/v2/header-05-centrado-instrument/index.html",
+      "status": "candidate"
+    },
+    {
+      "id": "header-06-centrado-utilitarios",
+      "input": "benchmark/inputs/header-06-centrado-utilitarios.md",
+      "output": "benchmark/components/header/outputs/v3/header-06-centrado-utilitarios/index.html",
+      "status": "candidate"
+    },
+    {
+      "id": "header-07-centrado-utilitarios-instrument",
+      "input": "benchmark/inputs/header-06-centrado-utilitarios.md",
+      "output": "benchmark/components/header/outputs/v3/header-07-centrado-utilitarios-instrument/index.html",
+      "status": "candidate"
+    },
+    {
+      "id": "header-08-estados-tema",
+      "input": "benchmark/inputs/header-08-estados-tema.md",
+      "output": "benchmark/components/header/outputs/v4/header-08-estados-tema/index.html",
+      "status": "candidate",
+      "states": [
+        {
+          "id": "tema-escuro",
+          "width": 390,
+          "click": ".js-theme",
+          "label": "tema escuro"
+        },
+        {
+          "id": "tema-escuro-menu",
+          "width": 390,
+          "click": [
+            ".js-theme",
+            ".js-menu"
+          ],
+          "label": "tema escuro · menu aberto"
+        },
+        {
+          "id": "hover-link",
+          "width": 1440,
+          "hover": ".nav-left a:nth-child(2)",
+          "label": "hover no link",
+          "wait": 450
+        },
+        {
+          "id": "hover-cta",
+          "width": 1440,
+          "hover": ".nav-right .btn",
+          "label": "hover no CTA",
+          "wait": 450
+        },
+        {
+          "id": "hover-avatar",
+          "width": 1440,
+          "hover": ".avatar",
+          "label": "hover no avatar",
+          "wait": 450
+        }
+      ]
+    },
+    {
+      "id": "header-09-estados-tema-instrument",
+      "input": "benchmark/inputs/header-08-estados-tema.md",
+      "output": "benchmark/components/header/outputs/v4/header-09-estados-tema-instrument/index.html",
+      "status": "candidate",
+      "states": [
+        {
+          "id": "tema-escuro",
+          "width": 390,
+          "click": ".js-theme",
+          "label": "tema escuro"
+        },
+        {
+          "id": "tema-escuro-menu",
+          "width": 390,
+          "click": [
+            ".js-theme",
+            ".js-menu"
+          ],
+          "label": "tema escuro · menu aberto"
+        },
+        {
+          "id": "hover-link",
+          "width": 1440,
+          "hover": ".nav-left a:nth-child(2)",
+          "label": "hover no link",
+          "wait": 450
+        },
+        {
+          "id": "hover-cta",
+          "width": 1440,
+          "hover": ".nav-right .btn",
+          "label": "hover no CTA",
+          "wait": 450
+        },
+        {
+          "id": "hover-avatar",
+          "width": 1440,
+          "hover": ".avatar",
+          "label": "hover no avatar",
+          "wait": 450
+        }
+      ]
+    }
+  ]
+}

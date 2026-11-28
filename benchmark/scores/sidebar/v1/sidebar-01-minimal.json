@@ -1,0 +1,43 @@
+{
+  "file": "/home/moreiragabryel/Documentos/AntiIAslop-Design/benchmark/components/sidebar/outputs/v1/sidebar-01-minimal/index.html",
+  "count": 0,
+  "score": 0,
+  "verdict": {
+    "max": 2,
+    "label": "intencional",
+    "reading": "Interface intencional; revisar detalhe"
+  },
+  "categoryCounts": {},
+  "flagged": [],
+  "manual": [
+    {
+      "id": "card-dentro-de-card",
+      "label": "Card dentro de card com o mesmo peso",
+      "category": "layout",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Um nível de container; agrupar por seção"
+    },
+    {
+      "id": "densidade-baixa",
+      "label": "Muito espaço vazio com pouco dado",
+      "category": "layout",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Densidade adequada ao uso: mais dado, menos moldura"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "scroll-horizontal-390",
+      "label": "Scroll horizontal em 390 px",
+      "category": "layout",
+      "severity": 3,
+      "mode": "browser",
+      "source": "derivado",
+      "fix": "Reflow real; tabela rola só dentro do próprio container"
+    }
+  ]
+}

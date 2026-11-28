@@ -1,0 +1,55 @@
+{
+  "file": "/home/moreiragabryel/Documentos/AntiIAslop-Design/benchmark/components/hero/outputs/v1/hero-02-cli-devtool/index.html",
+  "count": 1,
+  "score": 2,
+  "verdict": {
+    "max": 2,
+    "label": "intencional",
+    "reading": "Interface intencional; revisar detalhe"
+  },
+  "categoryCounts": {
+    "tipografia": 1
+  },
+  "flagged": [
+    {
+      "id": "emoji-nos-titulos",
+      "label": "Emoji nos títulos ou como ícone",
+      "category": "tipografia",
+      "severity": 2,
+      "fix": "Título em texto; ícone em SVG quando necessário",
+      "evidence": "✔",
+      "confidence": "média"
+    }
+  ],
+  "manual": [
+    {
+      "id": "card-dentro-de-card",
+      "label": "Card dentro de card com o mesmo peso",
+      "category": "layout",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Um nível de container; agrupar por seção"
+    },
+    {
+      "id": "densidade-baixa",
+      "label": "Muito espaço vazio com pouco dado",
+      "category": "layout",
+      "severity": 1,
+      "mode": "manual",
+      "source": "derivado",
+      "fix": "Densidade adequada ao uso: mais dado, menos moldura"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "scroll-horizontal-390",
+      "label": "Scroll horizontal em 390 px",
+      "category": "layout",
+      "severity": 3,
+      "mode": "browser",
+      "source": "derivado",
+      "fix": "Reflow real; tabela rola só dentro do próprio container"
+    }
+  ]
+}

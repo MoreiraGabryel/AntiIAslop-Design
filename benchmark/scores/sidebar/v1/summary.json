@@ -1,0 +1,42 @@
+{
+  "stage": "sidebar",
+  "version": "v1",
+  "generatedAt": "2026-11-28T19:28:51.116Z",
+  "cases": [
+    {
+      "id": "sidebar-01-minimal",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "sidebar-02-modular",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "sidebar-03-perfil",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 0,
+  "totalWeight": 0
+}

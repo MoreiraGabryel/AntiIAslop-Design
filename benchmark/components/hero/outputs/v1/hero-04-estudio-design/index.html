@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio de design — hero v1</title>
+<link rel="stylesheet" href="../../../../../../skill/tokens.css">
+<style>
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-6); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { font-weight: 650; letter-spacing: -0.01em; text-decoration: none; }
+  .nav nav a { color: var(--color-muted); font-size: var(--text-sm); text-decoration: none; margin-left: var(--space-6); transition: color var(--dur-fast) var(--ease-out); }
+  .nav nav a:hover { color: var(--color-text); }
+
+  .hero { padding: var(--space-16) 0 var(--space-12); }
+  h1 { font-size: var(--text-5xl); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 var(--space-6); font-weight: 650; max-width: 16ch; }
+  .lede { display: grid; grid-template-columns: 1fr auto; gap: var(--space-8); align-items: end; border-top: 1px solid var(--color-border); padding-top: var(--space-6); }
+  .lede p { margin: 0; color: var(--color-muted); font-size: var(--text-lg); max-width: 44ch; }
+  .lede a { color: var(--color-text); text-decoration: underline; text-underline-offset: 4px; font-size: var(--text-sm); white-space: nowrap; }
+  .lede a:hover { color: var(--color-accent); }
+
+  .works { display: grid; grid-template-columns: 1.6fr 1fr; grid-template-rows: auto auto; gap: var(--space-6); padding-bottom: var(--space-16); }
+  .work { margin: 0; }
+  .work .img { border-radius: var(--radius-md); border: 1px solid var(--color-border); background: var(--color-surface); }
+  .work figcaption { display: flex; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-3); font-size: var(--text-sm); }
+  .work figcaption span:last-child { color: var(--color-muted); }
+  .w1 { grid-row: span 2; }
+  .w1 .img { aspect-ratio: 4 / 5; background: #d6d3d1; }
+  .w2 .img { aspect-ratio: 16 / 9; background: #0f766e; }
+  .w3 .img { aspect-ratio: 1 / 1; background: #1c1917; }
+  .w1 .img, .w2 .img, .w3 .img { transition: transform var(--dur-base) var(--ease-out); }
+  .work:hover .img { transform: translateY(-2px); }
+
+  @media (max-width: 760px) {
+    h1 { font-size: var(--text-4xl); }
+    .lede { grid-template-columns: 1fr; gap: var(--space-4); }
+    .works { grid-template-columns: 1fr; }
+    .w1 { grid-row: auto; }
+    .nav nav a:not(:last-child) { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="#">Marrom & Vale</a>
+    <nav aria-label="Principal">
+      <a href="#">Trabalhos</a>
+      <a href="#">Processo</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Identidade e site para startups que ainda estão decidindo quem são.</h1>
+      <div class="lede">
+        <p>Três a seis semanas do primeiro briefing ao lançamento. Você recebe marca, sistema visual e um site que se sustenta sozinho.</p>
+        <a href="#">Ver portfólio completo</a>
+      </div>
+    </section>
+
+    <section class="works" aria-label="Trabalhos recentes">
+      <figure class="work w1">
+        <div class="img" role="img" aria-label="Capa do projeto Rota"></div>
+        <figcaption><span>Rota — identidade e site</span><span>2026</span></figcaption>
+      </figure>
+      <figure class="work w2">
+        <div class="img" role="img" aria-label="Capa do projeto Fio"></div>
+        <figcaption><span>Fio — sistema visual</span><span>2026</span></figcaption>
+      </figure>
+      <figure class="work w3">
+        <div class="img" role="img" aria-label="Capa do projeto Noite"></div>
+        <figcaption><span>Noite — marca</span><span>2025</span></figcaption>
+      </figure>
+    </section>
+  </main>
+</div>
+</body>
+</html>

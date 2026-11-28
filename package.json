@@ -1,0 +1,13 @@
+{
+  "name": "antiiaslop-design",
+  "private": true,
+  "description": "Benchmark e skill anti-ai-slop",
+  "scripts": {
+    "benchmark": "node benchmark/run.mjs",
+    "audit": "node benchmark/audit.mjs",
+    "test:sidebar": "node benchmark/test-sidebar.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}

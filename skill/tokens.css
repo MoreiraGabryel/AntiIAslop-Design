@@ -1,0 +1,198 @@
+/* anti-ai-slop — tokens base
+   Fechados junto com o header (etapa 1.1).
+   Sistema de cor: neutro quente + um accent (teal) + três semânticas.
+   Claro é o padrão; escuro por prefers-color-scheme ou data-theme="dark".
+   Nenhum valor de cor deve ser escrito fora deste arquivo. */
+
+:root {
+  color-scheme: light;
+
+  /* ── escala neutra quente ───────────────────────────────
+     Uma única família, do papel ao quase-preto. Tudo abaixo
+     (fundo, texto, borda) sai daqui — não inventar cinzas. */
+  --neutral-0: #ffffff;
+  --neutral-50: #fafaf9;
+  --neutral-100: #f4f2ee;
+  --neutral-200: #e7e5e4;
+  --neutral-300: #d6d2c8;
+  --neutral-400: #a8a29e;
+  --neutral-500: #78716c;
+  --neutral-600: #57534e;
+  --neutral-700: #44403c;
+  --neutral-800: #2a2825;
+  --neutral-900: #1c1917;
+  --neutral-950: #0f0e0c;
+
+  /* ── accent: teal ───────────────────────────────────────
+     Usado em uma ou duas ações por tela. Nunca como fundo
+     de área grande, nunca decorativo. */
+  --teal-50: #f0fdfa;
+  --teal-100: #ccfbf1;
+  --teal-200: #99f6e4;
+  --teal-300: #5eead4;
+  --teal-500: #14b8a6;
+  --teal-600: #0d9488;
+  --teal-700: #0f766e;
+  --teal-800: #115e59;
+  --teal-900: #134e4a;
+
+  /* ── semânticas ─────────────────────────────────────────
+     Só para estado (sucesso, atenção, erro). Nunca para
+     decorar KPI, chip ou gráfico. */
+  --green-700: #15803d;
+  --green-400: #4ade80;
+  --amber-800: #92400e;
+  --amber-400: #fbbf24;
+  --red-700: #b91c1c;
+  --red-400: #f87171;
+
+  /* ── tema claro ─────────────────────────────────────────*/
+  --color-bg: var(--neutral-50);
+  --color-surface: var(--neutral-0);
+  --color-border: var(--neutral-200);
+  --color-border-strong: var(--neutral-300);
+  --color-text: var(--neutral-900);
+  --color-muted: var(--neutral-600);
+  --color-faint: var(--neutral-400);
+
+  --color-accent: var(--teal-700);
+  --color-accent-text: #ffffff;
+  --color-accent-hover: #0d655f;   /* accent −14% */
+  --color-accent-active: #0c5e58;  /* accent −20% */
+  --color-accent-subtle: var(--teal-50);
+  --color-accent-border: var(--teal-200);
+  --color-focus: var(--teal-700);
+
+  /* tons de interação — explícitos, sem color-mix */
+  --color-hover: #eae9e6;          /* fundo de ícone em hover (7%) */
+  --color-active: #e2e0dc;         /* fundo de ícone pressionado (11%) */
+  --color-row-hover: #f8f7f6;      /* linha de tabela/lista em hover (3%) */
+
+  --color-success: var(--green-700);
+  --color-success-subtle: #f0fdf4;
+  --color-warning: var(--amber-800);
+  --color-warning-subtle: #fffbeb;
+  --color-danger: var(--red-700);
+  --color-danger-subtle: #fef2f2;
+
+  /* ── tipografia ─────────────────────────────────────────*/
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --leading-tight: 1.1;
+  --leading-body: 1.6;
+
+  /* ── espaçamento (escala de 4 px) ───────────────────────*/
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ── forma ──────────────────────────────────────────────*/
+  --radius-sm: 4px;    /* tags, selos */
+  --radius-md: 8px;    /* superfícies: cards, painéis, ícones */
+  --radius-btn: 10px;  /* controles: botões, avatar, menu */
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow-md: 0 4px 12px rgb(0 0 0 / 0.06);
+
+  /* ── movimento ──────────────────────────────────────────*/
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 280ms;
+}
+
+/* ── tema escuro — o mesmo sistema, monocromático ────────
+   O accent vira claro (CTA branco com texto escuro). */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --color-bg: var(--neutral-950);
+    --color-surface: var(--neutral-900);
+    --color-border: var(--neutral-800);
+    --color-border-strong: var(--neutral-700);
+    --color-text: var(--neutral-100);
+    --color-muted: var(--neutral-400);
+    --color-faint: var(--neutral-500);
+
+    --color-accent: #e9e6df;
+    --color-accent-text: #14120f;
+    --color-accent-hover: #c8c6c0;
+    --color-accent-active: #bab8b2;
+    --color-accent-subtle: #1f1e1b;
+    --color-accent-border: #3a3733;
+    --color-focus: var(--neutral-300);
+
+    --color-hover: #1f1e1c;
+    --color-active: #282725;
+    --color-row-hover: #22201d;
+
+    --color-success: var(--green-400);
+    --color-success-subtle: #12241a;
+    --color-warning: var(--amber-400);
+    --color-warning-subtle: #241d0d;
+    --color-danger: var(--red-400);
+    --color-danger-subtle: #2a1515;
+
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-md: 0 4px 12px rgb(0 0 0 / 0.35);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: var(--neutral-950);
+  --color-surface: var(--neutral-900);
+  --color-border: var(--neutral-800);
+  --color-border-strong: var(--neutral-700);
+  --color-text: var(--neutral-100);
+  --color-muted: var(--neutral-400);
+  --color-faint: var(--neutral-500);
+
+  --color-accent: #e9e6df;
+  --color-accent-text: #14120f;
+  --color-accent-hover: #c8c6c0;
+  --color-accent-active: #bab8b2;
+  --color-accent-subtle: #1f1e1b;
+  --color-accent-border: #3a3733;
+  --color-focus: var(--neutral-300);
+
+  --color-hover: #1f1e1c;
+  --color-active: #282725;
+  --color-row-hover: #22201d;
+
+  --color-success: var(--green-400);
+  --color-success-subtle: #12241a;
+  --color-warning: var(--amber-400);
+  --color-warning-subtle: #241d0d;
+  --color-danger: var(--red-400);
+  --color-danger-subtle: #2a1515;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-md: 0 4px 12px rgb(0 0 0 / 0.35);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+
+/* base mínima compartilhada */
+html, body { margin: 0; background: var(--color-bg); color: var(--color-text); }
+body { font-family: var(--font-sans); font-size: var(--text-base); line-height: var(--leading-body); -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; }
+button { font: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
+}

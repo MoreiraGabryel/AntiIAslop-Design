@@ -1,0 +1,31 @@
+{
+  "stage": "header",
+  "version": "v3",
+  "generatedAt": "2026-11-18T16:53:51.701Z",
+  "cases": [
+    {
+      "id": "header-06-centrado-utilitarios",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    },
+    {
+      "id": "header-07-centrado-utilitarios-instrument",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 0,
+  "totalWeight": 0
+}

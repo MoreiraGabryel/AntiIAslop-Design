@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLI de regressão visual — hero v1</title>
+<link rel="stylesheet" href="../../../../../../skill/tokens.css">
+<style>
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-6); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid var(--color-border); }
+  .brand { font-family: var(--font-mono); font-size: var(--text-sm); }
+  .nav a { text-decoration: none; color: var(--color-muted); font-size: var(--text-sm); margin-left: var(--space-6); transition: color var(--dur-fast) var(--ease-out); }
+  .nav a:hover { color: var(--color-text); }
+
+  .hero { padding: var(--space-16) 0 var(--space-12); display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-12); align-items: start; }
+  h1 { font-size: var(--text-5xl); line-height: var(--leading-tight); letter-spacing: -0.025em; margin: 0 0 var(--space-4); font-weight: 650; }
+  .sub { color: var(--color-muted); font-size: var(--text-lg); max-width: 40ch; margin: 0 0 var(--space-8); }
+
+  .install { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); font-family: var(--font-mono); font-size: var(--text-sm); }
+  .install code { overflow-x: auto; white-space: nowrap; }
+  .copy { background: transparent; color: var(--color-muted); border: 1px solid var(--color-border); border-radius: var(--radius-sm); height: 28px; padding: 0 var(--space-3); cursor: pointer; font-size: 12px; transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out); }
+  .copy:hover { color: var(--color-text); border-color: var(--color-muted); }
+  .links { display: flex; gap: var(--space-6); margin-top: var(--space-6); font-size: var(--text-sm); }
+  .links a { color: var(--color-muted); text-decoration: none; }
+  .links a:hover { color: var(--color-text); text-decoration: underline; }
+
+  .term { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); font-family: var(--font-mono); font-size: 13px; line-height: 1.7; padding: var(--space-4) var(--space-6); margin: 0; overflow-x: auto; }
+  .term .dim { color: var(--color-muted); }
+  .term .ok { color: var(--color-success); }
+  .term .bad { color: var(--color-danger); }
+
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; gap: var(--space-8); padding: var(--space-8) 0; }
+    h1 { font-size: var(--text-4xl); }
+    .nav a:not(:last-child) { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Principal">
+    <span class="brand">pixdiff&#8209;cli</span>
+    <div>
+      <a href="#">Docs</a>
+      <a href="#">Changelog</a>
+      <a href="#">GitHub</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Regressão visual no terminal, sem serviço externo.</h1>
+      <p class="sub">Compara screenshots de cada commit contra a baseline e mostra só o que mudou. Roda local e no CI.</p>
+      <div class="install">
+        <code id="cmd">npm i -g pixdiff-cli</code>
+        <button class="copy" type="button" onclick="navigator.clipboard && navigator.clipboard.writeText(document.getElementById('cmd').textContent)">Copiar</button>
+      </div>
+      <div class="links">
+        <a href="#">Ler a documentação</a>
+        <a href="#">Exemplo com Playwright</a>
+      </div>
+    </div>
+
+    <pre class="term" aria-label="Exemplo de saída"><span class="dim">$</span> pixdiff run --baseline ./shots
+<span class="dim">3 páginas comparadas</span>
+<span class="ok">✔</span> /home              sem diferença
+<span class="bad">✖</span> /pricing           2,4% pixels alterados
+    <span class="dim">região:</span> cabeçalho (x 0–1440, y 0–64)
+<span class="ok">✔</span> /docs/install      sem diferença
+
+<span class="dim">1 regressão. Relatório em</span> ./pixdiff-report/index.html</pre>
+  </section>
+</div>
+</body>
+</html>

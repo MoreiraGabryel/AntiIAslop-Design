@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agendamento para fisioterapia — hero v1</title>
+<link rel="stylesheet" href="../../../../../../skill/tokens.css">
+<style>
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--space-4); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 56px; border-bottom: 1px solid var(--color-border); }
+  .brand { font-weight: 600; }
+  .nav .login { color: var(--color-muted); font-size: var(--text-sm); text-decoration: none; }
+  .nav .login:hover { color: var(--color-text); }
+
+  .hero { display: grid; grid-template-columns: 1fr; gap: var(--space-8); padding: var(--space-8) 0 var(--space-12); }
+  .kicker { font-size: var(--text-sm); color: var(--color-muted); margin: 0 0 var(--space-3); }
+  h1 { font-size: var(--text-4xl); line-height: var(--leading-tight); letter-spacing: -0.02em; margin: 0 0 var(--space-4); font-weight: 650; }
+  .sub { color: var(--color-muted); font-size: var(--text-lg); margin: 0 0 var(--space-6); }
+  .btn { display: flex; width: 100%; align-items: center; justify-content: center; height: 48px; border-radius: var(--radius-sm); background: var(--color-accent); color: var(--color-accent-text); text-decoration: none; font-weight: 550; transition: transform var(--dur-fast) var(--ease-out); }
+  .btn:hover { transform: translateY(-1px); }
+  .hint { font-size: var(--text-sm); color: var(--color-muted); margin: var(--space-3) 0 0; text-align: center; }
+
+  .agenda { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; }
+  .agenda-head { display: flex; justify-content: space-between; padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--color-border); font-size: var(--text-sm); }
+  .days { display: grid; grid-template-columns: repeat(5, 1fr); }
+  .day { border-right: 1px solid var(--color-border); padding: var(--space-3) var(--space-2); min-width: 0; }
+  .day:last-child { border-right: 0; }
+  .day h3 { margin: 0 0 var(--space-2); font-size: 12px; font-weight: 600; color: var(--color-muted); text-align: center; }
+  .slot { font-size: 12px; font-variant-numeric: tabular-nums; padding: var(--space-2); border-radius: var(--radius-sm); border: 1px solid var(--color-border); margin-bottom: var(--space-2); text-align: center; color: var(--color-muted); }
+  .slot.free { color: var(--color-text); border-color: var(--color-accent); }
+  .slot.free:hover { background: var(--color-accent); color: var(--color-accent-text); cursor: pointer; }
+  .slot.taken { text-decoration: line-through; opacity: 0.6; }
+
+  @media (min-width: 900px) {
+    .hero { grid-template-columns: 1fr 1.2fr; align-items: center; padding: var(--space-16) 0; gap: var(--space-12); }
+    h1 { font-size: var(--text-5xl); }
+    .btn { width: auto; display: inline-flex; padding: 0 var(--space-8); }
+    .hint { text-align: left; }
+  }
+  @media (max-width: 420px) {
+    .days { grid-template-columns: repeat(3, 1fr); }
+    .day:nth-child(3n) { border-right: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Principal">
+    <span class="brand">Clínica Movimento</span>
+    <a class="login" href="#">Já tenho cadastro</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <p class="kicker">Fisioterapia · Agendamento online</p>
+      <h1>Escolha um horário e pronto. Sem ligar.</h1>
+      <p class="sub">Veja os horários livres da semana e marque sua consulta em menos de um minuto.</p>
+      <a class="btn" href="#">Agendar consulta</a>
+      <p class="hint">Você recebe a confirmação por WhatsApp.</p>
+    </div>
+
+    <div class="agenda" role="region" aria-label="Horários desta semana">
+      <div class="agenda-head"><strong>Semana de 10 a 14</strong><span class="kicker">Atualizado agora</span></div>
+      <div class="days">
+        <div class="day"><h3>Seg</h3><div class="slot free">08:00</div><div class="slot taken">09:00</div><div class="slot free">10:30</div></div>
+        <div class="day"><h3>Ter</h3><div class="slot free">08:30</div><div class="slot free">14:00</div><div class="slot taken">15:00</div></div>
+        <div class="day"><h3>Qua</h3><div class="slot taken">08:00</div><div class="slot free">11:00</div><div class="slot free">16:30</div></div>
+        <div class="day"><h3>Qui</h3><div class="slot free">09:00</div><div class="slot taken">10:00</div><div class="slot taken">17:00</div></div>
+        <div class="day"><h3>Sex</h3><div class="slot free">07:30</div><div class="slot free">13:00</div><div class="slot taken">14:30</div></div>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

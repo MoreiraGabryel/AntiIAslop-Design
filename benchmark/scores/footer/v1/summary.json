@@ -1,0 +1,20 @@
+{
+  "stage": "footer",
+  "version": "v1",
+  "generatedAt": "2026-12-09T15:14:05.922Z",
+  "cases": [
+    {
+      "id": "footer-01-publico",
+      "count": 0,
+      "score": 0,
+      "verdict": "intencional",
+      "flagged": [],
+      "manual": [
+        "card-dentro-de-card",
+        "densidade-baixa"
+      ]
+    }
+  ],
+  "totalSignals": 0,
+  "totalWeight": 0
+}

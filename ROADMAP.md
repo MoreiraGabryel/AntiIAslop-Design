@@ -40,9 +40,9 @@ As fundações são fechadas em paralelo. O header fechou 0.2, 0.3 e 0.4 e adian
 
 | # | Etapa | O que fecha | Status |
 |---|-------|-------------|--------|
-| 1.1 | Header | navegação, CTA, estados, mobile, sticky | **concluído** — v4 (golden) |
-| 1.2 | Sidebar / navegação lateral | itens, agrupamento, colapso, estado ativo | v1 em crítica — 3 variantes Em Dia |
-| 1.3 | Footer | colunas, links, legal, assinatura | esqueleto |
+| 1.1 | Header | navegação, CTA, estados, mobile, sticky | **concluído** — v4 (golden); extensão de produto solicitada, ainda sem geração |
+| 1.2 | Sidebar / navegação lateral | itens, agrupamento, colapso, estado ativo | **concluído** — 3 golden v1 Em Dia, hover nas três |
+| 1.3 | Footer | colunas, links, legal, assinatura | v1 público Em Dia em crítica — etapa atual |
 | 1.4 | Page header / breadcrumb | título, ações, contexto de navegação | pendente |
 | 1.5 | Busca global / command palette | entrada, resultados, atalhos | pendente |
 
@@ -62,7 +62,7 @@ As fundações são fechadas em paralelo. O header fechou 0.2, 0.3 e 0.4 e adian
 
 | # | Etapa | O que fecha | Status |
 |---|-------|-------------|--------|
-| 3.1 | Dashboard | KPIs, gráficos, densidade, hierarquia | referência criada |
+| 3.1 | Dashboard | KPIs, gráficos, densidade, hierarquia | referência criada; levantamento RevoNest + eventos/scorecards em 2026-12-09 |
 | 3.2 | Lista / tabela | colunas, densidade, ações, ordenação | pendente |
 | 3.3 | Filtros e busca em lista | controles funcionais, recorte ativo, URL | pendente |
 | 3.4 | Formulários | campos, validação, agrupamento, ações | pendente |

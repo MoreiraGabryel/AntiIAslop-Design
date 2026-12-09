@@ -54,8 +54,8 @@ Se a tarefa for revisar uma interface existente em vez de criar, começar por `r
 | Cor e temas | `references/cores.md` | fechado |
 | Header | `references/header.md` | fechado |
 | Hero | `references/hero.md` | em levantamento |
-| Footer | `references/footer.md` | em levantamento |
-| Sidebar | `references/sidebar.md` | em levantamento |
+| Footer | `references/footer.md` | em levantamento — etapa atual |
+| Sidebar | `references/sidebar.md` | fechado — três modelos aprovados |
 | Checkbox | `references/checkbox.md` | em levantamento |
 | Dashboard | `references/dashboard.md` | em levantamento |
 | Auditoria (diagnóstico) | `references/auditoria-ai-slop.md` | — |

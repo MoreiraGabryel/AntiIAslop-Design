@@ -5,7 +5,8 @@
   "scripts": {
     "benchmark": "node benchmark/run.mjs",
     "audit": "node benchmark/audit.mjs",
-    "test:sidebar": "node benchmark/test-sidebar.mjs"
+    "test:sidebar": "node benchmark/test-sidebar.mjs",
+    "test:footer": "node benchmark/test-footer.mjs"
   },
   "devDependencies": {
     "playwright": "^1.49.0"

@@ -9,4 +9,4 @@ Mesmo conteúdo e comportamento nas três direções de sidebar:
 
 Usar Geist e os tokens de cor existentes. Dados demonstrativos claramente identificados, persistência local sem backend, sem pagamentos reais ou integração bancária. Cadastro manual de boleto/conta, baixa como pago, filtros, tema claro/escuro, perfil com upload local e remoção de foto. Mobile com drawer acessível. Não tornar o header de marketing obrigatório no shell de produto.
 
-As variantes são candidatas para crítica; não são exemplos golden nem regras aprovadas.
+Histórico: variantes inicialmente candidatas para crítica, aprovadas pelo usuário em 2026-11-28 e promovidas a golden após incorporar expansão por hover nas três. Regras consolidadas em `skill/references/sidebar.md`.

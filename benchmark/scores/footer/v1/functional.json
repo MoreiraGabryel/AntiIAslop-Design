@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-09T15:15:16.023Z",
+  "status": "passed",
+  "checks": [
+    "responsivo e diálogo @ 1440",
+    "responsivo e diálogo @ 768",
+    "responsivo e diálogo @ 390",
+    "tema persistente",
+    "validação nativa, espaços rejeitados, confirmação sem envio",
+    "termos e fechamento",
+    "destinos internos, voltar ao topo, movimento reduzido",
+    "sem erros JS"
+  ]
+}

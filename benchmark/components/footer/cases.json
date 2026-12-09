@@ -1,0 +1,14 @@
+{
+  "stage": "footer",
+  "reference": "skill/references/footer.md",
+  "viewports": [1440, 768, 390],
+  "states": [
+    {"id":"hover-contato","width":1440,"hover":".contact-link","label":"hover no contato"},
+    {"id":"tema-escuro","width":1440,"click":".js-theme","label":"tema escuro"},
+    {"id":"contato-mobile","width":390,"click":"[data-dialog=contact]","label":"formulário demonstrativo"},
+    {"id":"privacidade","width":390,"click":"[data-dialog=privacy]","label":"privacidade do protótipo"}
+  ],
+  "cases": [
+    {"id":"footer-01-publico","input":"benchmark/inputs/footer-em-dia-publico.md","output":"benchmark/components/footer/outputs/v1/footer-01-publico/index.html","status":"candidate"}
+  ]
+}

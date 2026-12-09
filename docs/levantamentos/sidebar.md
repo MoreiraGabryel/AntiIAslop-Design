@@ -1,6 +1,6 @@
 # Levantamento — Sidebar
 
-Status: **v1 implementada para crítica** — referências e briefing enviados pelo usuário em 2026-11-28. Três variantes candidatas; nenhuma aprovada ainda.
+Status: **fechado em 2026-11-28** — usuário aprovou todos os três modelos e pediu o fechamento da etapa. Regras finais em `skill/references/sidebar.md`; três exemplos v1 promovidos a golden, incluindo `shared/`.
 
 ## Direção confirmada pelo usuário
 
@@ -34,24 +34,23 @@ A sidebar deve se adaptar ao pedido do produto, com três referências de estrut
 - As referências podem compartilhar recursos: uma sidebar minimalista também pode ter perfil. As três direções não precisam ser mutuamente exclusivas.
 - Distinguir preferência expressa, leitura da imagem e proposta de implementação; os detalhes observados não equivalem a aprovação.
 
-## Decisões pendentes
+## Decisões finais
 
 1. Produto e conteúdo de exemplo: **definido — Em Dia, aplicativo de gestão financeira individual**, com boletos, contas, visão geral, ajustes e perfil com nome/foto editáveis.
-2. Item ativo: fundo sutil, marcador lateral, ou combinação; cores das imagens ainda não escolhidas.
-3. Recolhimento: quais variantes permitem e como abrir submenus no trilho (clique, hover ou ambos).
-   - Atualização do usuário: **hover obrigatório nas três**. Desktop recolhido abre ao passar o mouse e fecha ao sair sem seleção. Implementado com abertura também por foco de teclado. No protótipo, selecionar fixa o painel aberto na sessão e o botão de recolher libera a fixação; interpretação ainda sujeita à crítica. Mobile continua por toque.
-4. Mobile: drawer e transição entre módulos/painel contextual.
-5. Perfil: informações e ações necessárias; busca, workspace e contadores só quando fizerem sentido.
+2. Item ativo: fundo neutro sutil + peso 600 + marcador lateral de 2 px; manter tokens já aprovados, sem copiar as paletas das imagens.
+3. Recolhimento: **hover obrigatório nas três**. Desktop recolhido abre ao passar o mouse e fecha ao sair sem seleção; foco de teclado também abre. Seleção fixa a expansão durante a sessão, botão de recolher libera. No modular, os ícones trocam o módulo por clique. Submenus flutuantes não fazem parte deste escopo aprovado.
+4. Mobile: até 760 px, drawer por toque com overlay, Escape e contenção de foco; troca de módulo pelo trilho.
+5. Perfil: nome editável e foto local editável/removível, com iniciais quando ausente. Perfil permanente no rodapé é condicional ao modelo. Busca e presença não são requisitos universais; não ficaram decisões de implementação pendentes nesta etapa.
 
 ## Próximo passo
 
-Revisar as três variantes com o usuário. Só consolidar em `skill/references/sidebar.md` após a crítica e aprovação.
+Iniciar **1.3 — Footer**, com levantamento em `docs/levantamentos/footer.md`. Servidor local compartilhado da porta 4173 encerrado a pedido do usuário; arquivos e capturas preservados.
 
 ## Variantes v1 — Em Dia
 
 Briefing comum: `benchmark/inputs/sidebar-em-dia.md`.
 
-| Caso | Direção | Recursos em teste |
+| Caso golden | Direção | Recursos aprovados |
 |------|---------|------------------|
 | `sidebar-01-minimal` | Uma coluna | ícone + rótulo, grupos Principal/Pessoal, perfil acessível sem bloco permanente no rodapé |
 | `sidebar-02-modular` | Trilho + painel contextual | módulos Finanças/Área pessoal, itens trocados conforme o módulo |

@@ -1,5 +1,36 @@
 # CHANGELOG
 
+## 2026-12-09 — footer — primeira versão pública Em Dia
+
+- **Pedido do usuário:** usar site público, registrar as referências da nova versão e fazer commit/push com autoria exclusiva de MoreiraGabryel, sem coautoria.
+- **Implementação candidata:** quatro áreas (marca, produto, informações, contato), ícones transparentes/monocromáticos, faixa informativa extensível sem certificações/pagamentos inventados, tema claro/escuro, diálogos e contato local sem envio. Estados de hover/foco/pressionado e mobile por toque.
+- **Referências:** About/Useful Links/Contact, WorkScale, AURA e Bite Me!, com interpretação e limites em `skill/references/footer-publico-v1.md`. Originais das imagens não estão incluídos no repositório.
+- **Evidências:** 0 sinais estáticos em `benchmark/scores/footer/v1/summary.json`; testes funcionais aprovados em `functional.json`; capturas locais em 1440/768/390 e estados adicionais. PNGs ignorados pelo Git conforme configuração existente.
+- **Arquivo:** benchmark/components/footer/outputs/v1/footer-01-publico/; benchmark/components/footer/cases.json; benchmark/inputs/footer-em-dia-publico.md; benchmark/test-footer.mjs; skill/references/footer.md; skill/references/footer-publico-v1.md.
+- **Estado:** aguardando revisão visual; nenhuma nova etapa fechada. Dashboard e header de produto registrados para depois; golden de header/sidebar intactos.
+
+---
+
+## 2026-12-09 — levantamento — footer, dados e interações
+
+- **Pedido do usuário:** rodapés com ícones discretos/transparentes, adaptação mobile, contato e área extensível para pagamentos/ícones/selos; dashboards com gráficos, melhorias/gastos e scorecards reativos a eventos; nova vertente de header de produto; efeitos básicos em todas as interações.
+- **Direção registrada:** feedback de hover/foco/pressionado e resultados de ações, sem depender de mouse; marcas e selos somente quando pertinentes e verdadeiros. Referências identificadas pelo conteúdo (About/WorkScale/Bite Me!/AURA/RevoNest), pois texto e anexos têm divergência de numeração.
+- **Arquivo:** docs/levantamentos/footer.md; docs/levantamentos/dashboard.md; ROADMAP.md.
+- **Escopo:** nenhuma nova aprovação/golden. Footer permanece etapa ativa; dados e header de produto ficam registrados para etapa posterior. Não modificar header/sidebar congelados. Implementar um bloco por vez com revisão visual do usuário.
+
+---
+
+## 2026-11-28 — sidebar — fechamento da etapa 1.2
+
+- **Crítica do usuário:** “gostei de todos esse modelos”, solicitando fechar a etapa, desligar os servidores e seguir para a próxima.
+- **Regra consolidada:** três estruturas aprovadas conforme o produto (minimalista, modular e com perfil), com expansão por mouse/foco, recolhimento ao sair sem seleção e fixação na sessão após escolher uma opção; controle para recolher e drawer por toque no mobile.
+- **Golden:** os três diretórios `sidebar-01-minimal`, `sidebar-02-modular` e `sidebar-03-perfil` em `benchmark/components/sidebar/outputs/v1/`, junto a `shared/`.
+- **Evidências:** 0 sinais estáticos em `benchmark/scores/sidebar/v1/summary.json`; testes funcionais das três variantes em `functional.json`; capturas em `benchmark/screenshots/sidebar/`, em 1440/768/390 e estados adicionais. Limitação da auditoria de HTML/CSS sobre conteúdo gerado por JS registrada na referência.
+- **Arquivo:** skill/references/sidebar.md; docs/levantamentos/sidebar.md; ROADMAP.md; README.md; skill/SKILL.md; benchmark/components/sidebar/cases.json.
+- **Operação:** servidor compartilhado da porta 4173 encerrado, sem apagar arquivos ou dados do navegador. Próxima etapa: 1.3 — Footer, em levantamento.
+
+---
+
 ## 2026-11-28 — sidebar — expansão por mouse nas três variantes
 
 - **Crítica do usuário:** faltou nas três sidebars abrir ao passar o mouse e fechar ao sair quando nada for selecionado; a interação deve estar embutida em todas.

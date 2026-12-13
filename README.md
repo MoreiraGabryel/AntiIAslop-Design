@@ -38,3 +38,10 @@ Referências de `dashboard` e da metodologia de identificação de AI slop (`ski
 `reference/taste-skill/` é somente leitura. Nenhum conteúdo dela é copiado para a skill.
 
 Header: v1 com três direções (editorial, minimal, produto), v2 centrada, v3 com slots de utilidade (busca, carrinho, notificações, configurações e perfil) e v4 com estados de hover, troca de tema claro/escuro e o sol/lua funcional — em `benchmark/components/header/outputs/v4/`, nas duas opções de tipografia moderna (Geist e Instrument Sans). A v4 foi aprovada e fechada em 2026-11-18: **0 sinais** nas duas fontes, sem overflow em 390.
+
+## Licença e autoria
+
+- Licença: **GNU Affero General Public License v3.0** (AGPL-3.0-only), texto em `LICENSE`.
+- Autor e mantenedor oficial: **MoreiraGabryel**.
+- Contribuições seguem `CONTRIBUTING.md`: entram sob AGPL-3.0 e não aceitam coautoria de IA nem atribuição a modelos.
+- Ao gerar código, a skill adiciona um comentário de autoria no final de cada arquivo e cria `ANTIAISLOP-LICENSE.md` na raiz do projeto. Regra em `skill/references/licenca-atribuicao.md`.

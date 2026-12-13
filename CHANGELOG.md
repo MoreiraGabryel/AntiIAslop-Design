@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 2026-12-10 — licença e atribuição
+
+- **Pedido do usuário:** adicionar licença de criação ao repositório e à skill, mantendo MoreiraGabryel como autor e mantenedor oficial, sem coautoria ou atribuição a IA.
+- **Licença:** GNU Affero General Public License v3.0 (AGPL-3.0-only) em `LICENSE`; metadados em `package.json`.
+- **Contribuições:** `CONTRIBUTING.md` define que pull requests e patches entram sob AGPL-3.0 e proíbem coautoria de IA.
+- **Skill:** `skill/references/licenca-atribuicao.md` define o comentário de autoria no final de cada arquivo gerado e o `ANTIAISLOP-LICENSE.md` na raiz do projeto; texto integral em `skill/references/agpl-3.0.txt`; regra citada em `skill/SKILL.md` e `README.md`.
+- **Estado:** aguardando revisão do usuário antes de commit/push.
+
+---
+
 ## 2026-12-09 — footer — primeira versão pública Em Dia
 
 - **Pedido do usuário:** usar site público, registrar as referências da nova versão e fazer commit/push com autoria exclusiva de MoreiraGabryel, sem coautoria.

@@ -2,6 +2,8 @@
   "name": "antiiaslop-design",
   "private": true,
   "description": "Benchmark e skill anti-ai-slop",
+  "author": "MoreiraGabryel",
+  "license": "AGPL-3.0-only",
   "scripts": {
     "benchmark": "node benchmark/run.mjs",
     "audit": "node benchmark/audit.mjs",
